@@ -39,3 +39,6 @@ hoisting()
 
 let subject 
 subject = "Science"      // can be done
+
+
+// Let is block scoped.

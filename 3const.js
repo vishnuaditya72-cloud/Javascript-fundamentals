@@ -37,3 +37,4 @@ const subject = "Mathematics"   // possibility
 subject = "Science"      // can not be done
 
 
+//  Const is also block scoped.

@@ -37,3 +37,4 @@ function hoisting(){
 // undefined
 hoisting()
 
+// Basically var is function scoped.
